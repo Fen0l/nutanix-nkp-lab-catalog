@@ -1,6 +1,6 @@
 # Upstream version report
 
-Generated 2026-12-01 06:22 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-01 10:32 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
