@@ -1,31 +1,31 @@
 # Upstream version report
 
-Generated 2026-11-30 06:24 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-01 06:22 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
 | Application | Catalog | Upstream chart | Upstream app | Status | Source |
 |---|---|---|---|---|---|
-| argo-cd | 10.18.0 | 10.20.0 | v3.6.3 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
+| argo-cd | 10.20.0 | 10.20.2 | v3.6.3 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
 | argo-events | 2.4.28 | 2.4.28 | v1.9.11 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
 | argo-rollouts | 2.43.12 | 2.43.12 | v1.10.2 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
-| argo-workflows | 2.0.18 | 2.0.19 | v4.1.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
-| backstage | 2.10.2 | 2.12.0 | - | outdated :arrow_up: | `oci://ghcr.io/backstage/charts/backstage` |
+| argo-workflows | 2.0.19 | 2.0.19 | v4.1.7 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
+| backstage | 2.12.0 | 2.12.0 | - | up-to-date | `oci://ghcr.io/backstage/charts/backstage` |
 | capsule | 0.15.2 | 0.15.2 | 0.15.2 | up-to-date | `oci://ghcr.io/projectcapsule/charts/capsule` |
 | cert-manager-approver-policy | 0.29.0 | 0.29.0 | v0.29.0 | up-to-date | `oci://quay.io/jetstack/charts/cert-manager-approver-policy` |
-| crossplane | 2.4.3 | 2.5.0 | 2.5.0 | outdated :arrow_up: | `https://charts.crossplane.io/stable (crossplane, mirrored)` |
-| dapr | 1.19.1 | 1.19.2 | 1.19.2 | outdated :arrow_up: | `https://dapr.github.io/helm-charts (dapr, mirrored)` |
+| crossplane | 2.5.0 | 2.5.0 | 2.5.0 | up-to-date | `https://charts.crossplane.io/stable (crossplane, mirrored)` |
+| dapr | 1.19.2 | 1.19.2 | 1.19.2 | up-to-date | `https://dapr.github.io/helm-charts (dapr, mirrored)` |
 | descheduler | 0.37.0 | 0.37.0 | 0.37.0 | up-to-date | `https://kubernetes-sigs.github.io/descheduler (descheduler, mirrored)` |
 | envoy-gateway | 1.10.0 | 1.10.0 | v1.10.0 | up-to-date | `oci://docker.io/envoyproxy/gateway-helm` |
 | falco | 9.2.2 | 9.2.2 | 0.45.2 | up-to-date | `oci://ghcr.io/falcosecurity/charts/falco` |
 | flagger | 1.45.0 | 1.45.0 | 1.45.0 | up-to-date | `oci://ghcr.io/fluxcd/charts/flagger` |
 | gitea | 12.7.0 | 12.7.0 | 1.27.0 | up-to-date | `oci://docker.gitea.com/charts/gitea` |
 | ingress-nginx | 4.15.1 | 4.15.1 | 1.15.1 | up-to-date | `https://kubernetes.github.io/ingress-nginx (ingress-nginx, mirrored)` |
-| jenkins | 5.13.3 | 5.14.3 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
+| jenkins | 5.14.3 | 5.14.7 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
 | k6-operator | 4.7.0 | 4.7.0 | 1.7.0 | up-to-date | `oci://ghcr.io/grafana/helm-charts/k6-operator` |
-| kafka-ui | 1.6.5 | 1.6.6 | v1.5.1 | outdated :arrow_up: | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
+| kafka-ui | 1.6.6 | 1.6.6 | v1.5.1 | up-to-date | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
 | keda-add-ons-http | 0.16.0 | 0.16.0 | 0.16.0 | up-to-date | `https://kedacore.github.io/charts (keda-add-ons-http, mirrored)` |
-| keda | 2.21.0 | 2.21.1 | 2.21.1 | outdated :arrow_up: | `https://kedacore.github.io/charts (keda, mirrored)` |
+| keda | 2.21.1 | 2.21.1 | 2.21.1 | up-to-date | `https://kedacore.github.io/charts (keda, mirrored)` |
 | keycloak | 7.4.0 | 7.4.0 | 26.8.1 | up-to-date | `https://codecentric.github.io/helm-charts (keycloakx, mirrored)` |
 | kubescape-operator | 1.42.0 | 1.42.0 | 1.42.0 | up-to-date | `https://kubescape.github.io/helm-charts (kubescape-operator, mirrored)` |
 | kured | 6.1.0 | 6.1.0 | 1.23.0 | up-to-date | `oci://ghcr.io/kubereboot/charts/kured` |
@@ -33,14 +33,14 @@ the daily workflow opens one pull request per outdated application.
 | kyverno | 3.10.0 | 3.10.0 | v1.20.0 | up-to-date | `oci://ghcr.io/kyverno/charts/kyverno` |
 | litmus | 3.30.0 | 3.30.0 | 3.30.0 | up-to-date | `oci://ghcr.io/litmuschaos/litmus-helm/litmus` |
 | mongodb-community-operator | 0.13.0 | 0.13.0 | 0.13.0 | up-to-date | `https://mongodb.github.io/helm-charts (community-operator, mirrored)` |
-| nginx-gateway-fabric | 2.8.1 | 2.9.1 | 2.9.1 | outdated :arrow_up: | `oci://ghcr.io/nginx/charts/nginx-gateway-fabric` |
-| openbao | 0.30.7 | 0.30.8 | v2.7.3 | outdated :arrow_up: | `oci://ghcr.io/openbao/charts/openbao` |
-| opentelemetry-collector | 0.178.3 | 0.183.2 | 0.165.0 | outdated :arrow_up: | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
+| nginx-gateway-fabric | 2.9.1 | 2.9.1 | 2.9.1 | up-to-date | `oci://ghcr.io/nginx/charts/nginx-gateway-fabric` |
+| openbao | 0.30.8 | 0.30.8 | v2.7.3 | up-to-date | `oci://ghcr.io/openbao/charts/openbao` |
+| opentelemetry-collector | 0.183.2 | 0.184.1 | 0.166.0 | outdated :arrow_up: | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
 | podinfo | 6.17.0 | 6.17.0 | 6.17.0 | up-to-date | `oci://ghcr.io/stefanprodan/charts/podinfo` |
 | policy-reporter | 3.11.2 | 3.11.2 | 3.11.2 | up-to-date | `oci://ghcr.io/kyverno/charts/policy-reporter` |
-| portainer | 245.3.1 | 245.4.1 | ce-latest-ee-2.45.4 | outdated :arrow_up: | `https://portainer.github.io/k8s (portainer, mirrored)` |
+| portainer | 245.4.1 | 245.4.1 | ce-latest-ee-2.45.4 | up-to-date | `https://portainer.github.io/k8s (portainer, mirrored)` |
 | redis-operator | 0.27.0 | 0.27.0 | 0.27.0 | up-to-date | `https://ot-container-kit.github.io/helm-charts (redis-operator, mirrored)` |
-| reflector | 10.0.78 | 10.0.81 | 10.0.81 | outdated :arrow_up: | `oci://ghcr.io/emberstack/helm-charts/reflector` |
+| reflector | 10.0.81 | 10.0.81 | 10.0.81 | up-to-date | `oci://ghcr.io/emberstack/helm-charts/reflector` |
 | sealed-secrets | 2.22.0 | 2.22.0 | 0.41.2 | up-to-date | `https://bitnami.github.io/sealed-secrets (sealed-secrets, mirrored)` |
 | strimzi-kafka-operator | 1.3.1 | 1.3.1 | 1.3.1 | up-to-date | `oci://quay.io/strimzi-helm/strimzi-kafka-operator` |
 | tempo | 1.24.4 | 1.24.4 | 2.9.0 | up-to-date | `oci://ghcr.io/grafana/helm-charts/tempo` |
@@ -48,6 +48,6 @@ the daily workflow opens one pull request per outdated application.
 | trivy-operator | 0.32.1 | 0.32.1 | 0.30.1 | up-to-date | `oci://ghcr.io/aquasecurity/helm-charts/trivy-operator` |
 | trust-manager | 0.26.0 | 0.26.0 | v0.26.0 | up-to-date | `oci://quay.io/jetstack/charts/trust-manager` |
 | vcluster | 0.38.0 | 0.38.0 | 0.38.0 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
-| victoria-logs | 0.13.13 | 0.13.14 | v1.55.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
+| victoria-logs | 0.13.14 | 0.13.14 | v1.55.0 | up-to-date | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**14 application(s) outdated.**
+**3 application(s) outdated.**
