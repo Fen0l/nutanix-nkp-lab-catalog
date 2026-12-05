@@ -1,6 +1,6 @@
 # Upstream version report
 
-Generated 2026-12-04 14:30 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-05 15:21 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
@@ -21,7 +21,7 @@ the daily workflow opens one pull request per outdated application.
 | flagger | 1.45.0 | 1.45.0 | 1.45.0 | up-to-date | `oci://ghcr.io/fluxcd/charts/flagger` |
 | gitea | 12.7.0 | 12.7.0 | 1.27.0 | up-to-date | `oci://docker.gitea.com/charts/gitea` |
 | ingress-nginx | 4.15.1 | 4.15.1 | 1.15.1 | up-to-date | `https://kubernetes.github.io/ingress-nginx (ingress-nginx, mirrored)` |
-| jenkins | 5.14.7 | 5.14.8 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
+| jenkins | 5.14.7 | 5.14.9 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
 | k6-operator | 4.7.0 | 4.7.0 | 1.7.0 | up-to-date | `oci://ghcr.io/grafana/helm-charts/k6-operator` |
 | kafka-ui | 1.6.6 | 1.6.6 | v1.5.1 | up-to-date | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
 | keda-add-ons-http | 0.16.0 | 0.16.0 | 0.16.0 | up-to-date | `https://kedacore.github.io/charts (keda-add-ons-http, mirrored)` |
@@ -35,7 +35,7 @@ the daily workflow opens one pull request per outdated application.
 | mongodb-community-operator | 0.13.0 | 0.13.0 | 0.13.0 | up-to-date | `https://mongodb.github.io/helm-charts (community-operator, mirrored)` |
 | nginx-gateway-fabric | 2.9.1 | 2.9.1 | 2.9.1 | up-to-date | `oci://ghcr.io/nginx/charts/nginx-gateway-fabric` |
 | openbao | 0.30.8 | 0.30.8 | v2.7.3 | up-to-date | `oci://ghcr.io/openbao/charts/openbao` |
-| opentelemetry-collector | 0.184.1 | 0.184.1 | 0.166.0 | up-to-date | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
+| opentelemetry-collector | 0.184.1 | 0.184.3 | 0.166.0 | outdated :arrow_up: | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
 | podinfo | 6.17.0 | 6.17.0 | 6.17.0 | up-to-date | `oci://ghcr.io/stefanprodan/charts/podinfo` |
 | policy-reporter | 3.11.2 | 3.11.2 | 3.11.2 | up-to-date | `oci://ghcr.io/kyverno/charts/policy-reporter` |
 | portainer | 245.4.1 | 245.4.1 | ce-latest-ee-2.45.4 | up-to-date | `https://portainer.github.io/k8s (portainer, mirrored)` |
@@ -50,4 +50,4 @@ the daily workflow opens one pull request per outdated application.
 | vcluster | 0.38.0 | 0.38.0 | 0.38.0 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
 | victoria-logs | 0.13.14 | 0.13.14 | v1.55.0 | up-to-date | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**4 application(s) outdated.**
+**5 application(s) outdated.**
