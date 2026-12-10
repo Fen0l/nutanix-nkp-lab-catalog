@@ -7,7 +7,7 @@ require (
 	github.com/fluxcd/helm-controller/api v1.4.5
 	github.com/fluxcd/pkg/runtime v0.90.0
 	github.com/mesosphere/kommander-applications/apptests v0.0.0-20260610175102-3c64b659a0aa
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	golang.org/x/mod v0.43.0
 	k8s.io/api v0.35.1
