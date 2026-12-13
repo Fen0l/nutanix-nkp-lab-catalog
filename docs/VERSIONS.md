@@ -1,6 +1,6 @@
 # Upstream version report
 
-Generated 2026-12-12 21:46 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-13 21:03 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
@@ -10,7 +10,7 @@ the daily workflow opens one pull request per outdated application.
 | argo-events | 2.4.28 | 2.4.29 | v1.9.13 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
 | argo-rollouts | 2.43.12 | 2.44.0 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
 | argo-workflows | 2.0.21 | 2.0.21 | v4.1.7 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
-| backstage | 2.12.0 | 2.12.0 | - | up-to-date | `oci://ghcr.io/backstage/charts/backstage` |
+| backstage | 2.12.0 | 2.13.0 | 1.55.2 | outdated :arrow_up: | `oci://ghcr.io/backstage/charts/backstage` |
 | capsule | 0.15.2 | 0.15.2 | 0.15.2 | up-to-date | `oci://ghcr.io/projectcapsule/charts/capsule` |
 | cert-manager-approver-policy | 0.29.0 | 0.29.0 | v0.29.0 | up-to-date | `oci://quay.io/jetstack/charts/cert-manager-approver-policy` |
 | crossplane | 2.5.0 | 2.5.0 | 2.5.0 | up-to-date | `https://charts.crossplane.io/stable (crossplane, mirrored)` |
@@ -21,7 +21,7 @@ the daily workflow opens one pull request per outdated application.
 | flagger | 1.45.0 | 1.45.0 | 1.45.0 | up-to-date | `oci://ghcr.io/fluxcd/charts/flagger` |
 | gitea | 12.7.0 | 12.7.0 | 1.27.0 | up-to-date | `oci://docker.gitea.com/charts/gitea` |
 | ingress-nginx | 4.15.1 | 4.15.1 | 1.15.1 | up-to-date | `https://kubernetes.github.io/ingress-nginx (ingress-nginx, mirrored)` |
-| jenkins | 5.14.26 | 5.15.8 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
+| jenkins | 5.14.26 | 5.15.9 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
 | k6-operator | 4.7.0 | 4.8.0 | 1.8.0 | outdated :arrow_up: | `oci://ghcr.io/grafana/helm-charts/k6-operator` |
 | kafka-ui | 1.6.6 | 1.6.6 | v1.5.1 | up-to-date | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
 | keda-add-ons-http | 0.16.0 | 0.16.0 | 0.16.0 | up-to-date | `https://kedacore.github.io/charts (keda-add-ons-http, mirrored)` |
@@ -42,7 +42,7 @@ the daily workflow opens one pull request per outdated application.
 | redis-operator | 0.28.0 | 0.28.0 | 0.28.0 | up-to-date | `https://ot-container-kit.github.io/helm-charts (redis-operator, mirrored)` |
 | reflector | 10.0.81 | 10.0.81 | 10.0.81 | up-to-date | `oci://ghcr.io/emberstack/helm-charts/reflector` |
 | sealed-secrets | 2.22.0 | 2.22.0 | 0.41.2 | up-to-date | `https://bitnami.github.io/sealed-secrets (sealed-secrets, mirrored)` |
-| strimzi-kafka-operator | 1.3.1 | 1.3.1 | 1.3.1 | up-to-date | `oci://quay.io/strimzi-helm/strimzi-kafka-operator` |
+| strimzi-kafka-operator | 1.3.1 | 1.4.0 | 1.4.0 | outdated :arrow_up: | `oci://quay.io/strimzi-helm/strimzi-kafka-operator` |
 | tempo | 1.24.4 | 1.24.4 | 2.9.0 | up-to-date | `oci://ghcr.io/grafana/helm-charts/tempo` |
 | tetragon | 1.8.0 | 1.8.0 | 1.8.0 | up-to-date | `https://helm.cilium.io (tetragon, mirrored)` |
 | trivy-operator | 0.32.1 | 0.32.1 | 0.30.1 | up-to-date | `oci://ghcr.io/aquasecurity/helm-charts/trivy-operator` |
@@ -50,4 +50,4 @@ the daily workflow opens one pull request per outdated application.
 | vcluster | 0.38.0 | 0.38.0 | 0.38.0 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
 | victoria-logs | 0.13.14 | 0.13.15 | v1.56.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**8 application(s) outdated.**
+**10 application(s) outdated.**
