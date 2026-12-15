@@ -1,15 +1,15 @@
 # Upstream version report
 
-Generated 2026-12-13 21:03 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-15 00:55 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
 | Application | Catalog | Upstream chart | Upstream app | Status | Source |
 |---|---|---|---|---|---|
-| argo-cd | 10.20.6 | 10.20.9 | v3.6.6 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
+| argo-cd | 10.20.6 | 10.20.12 | v3.6.6 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
 | argo-events | 2.4.28 | 2.4.29 | v1.9.13 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
-| argo-rollouts | 2.43.12 | 2.44.0 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
-| argo-workflows | 2.0.21 | 2.0.21 | v4.1.7 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
+| argo-rollouts | 2.43.12 | 2.44.1 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
+| argo-workflows | 2.0.21 | 2.0.22 | v4.1.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
 | backstage | 2.12.0 | 2.13.0 | 1.55.2 | outdated :arrow_up: | `oci://ghcr.io/backstage/charts/backstage` |
 | capsule | 0.15.2 | 0.15.2 | 0.15.2 | up-to-date | `oci://ghcr.io/projectcapsule/charts/capsule` |
 | cert-manager-approver-policy | 0.29.0 | 0.29.0 | v0.29.0 | up-to-date | `oci://quay.io/jetstack/charts/cert-manager-approver-policy` |
@@ -21,7 +21,7 @@ the daily workflow opens one pull request per outdated application.
 | flagger | 1.45.0 | 1.45.0 | 1.45.0 | up-to-date | `oci://ghcr.io/fluxcd/charts/flagger` |
 | gitea | 12.7.0 | 12.7.0 | 1.27.0 | up-to-date | `oci://docker.gitea.com/charts/gitea` |
 | ingress-nginx | 4.15.1 | 4.15.1 | 1.15.1 | up-to-date | `https://kubernetes.github.io/ingress-nginx (ingress-nginx, mirrored)` |
-| jenkins | 5.14.26 | 5.15.9 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
+| jenkins | 5.14.26 | 5.15.11 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
 | k6-operator | 4.7.0 | 4.8.0 | 1.8.0 | outdated :arrow_up: | `oci://ghcr.io/grafana/helm-charts/k6-operator` |
 | kafka-ui | 1.6.6 | 1.6.6 | v1.5.1 | up-to-date | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
 | keda-add-ons-http | 0.16.0 | 0.16.0 | 0.16.0 | up-to-date | `https://kedacore.github.io/charts (keda-add-ons-http, mirrored)` |
@@ -35,7 +35,7 @@ the daily workflow opens one pull request per outdated application.
 | mongodb-community-operator | 0.13.0 | 0.13.0 | 0.13.0 | up-to-date | `https://mongodb.github.io/helm-charts (community-operator, mirrored)` |
 | nginx-gateway-fabric | 2.9.2 | 2.9.2 | 2.9.2 | up-to-date | `oci://ghcr.io/nginx/charts/nginx-gateway-fabric` |
 | openbao | 0.30.8 | 0.30.8 | v2.7.3 | up-to-date | `oci://ghcr.io/openbao/charts/openbao` |
-| opentelemetry-collector | 0.184.3 | 0.184.3 | 0.166.0 | up-to-date | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
+| opentelemetry-collector | 0.184.3 | 0.185.0 | 0.167.0 | outdated :arrow_up: | `oci://ghcr.io/open-telemetry/opentelemetry-helm-charts/opentelemetry-collector` |
 | podinfo | 7.0.0 | 7.0.0 | 7.0.0 | up-to-date | `oci://ghcr.io/stefanprodan/charts/podinfo` |
 | policy-reporter | 3.11.2 | 3.11.2 | 3.11.2 | up-to-date | `oci://ghcr.io/kyverno/charts/policy-reporter` |
 | portainer | 245.4.1 | 245.5.0 | ce-latest-ee-2.45.5 | outdated :arrow_up: | `https://portainer.github.io/k8s (portainer, mirrored)` |
@@ -50,4 +50,4 @@ the daily workflow opens one pull request per outdated application.
 | vcluster | 0.38.0 | 0.38.0 | 0.38.0 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
 | victoria-logs | 0.13.14 | 0.13.15 | v1.56.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**10 application(s) outdated.**
+**12 application(s) outdated.**
