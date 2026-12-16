@@ -1,17 +1,17 @@
 # Upstream version report
 
-Generated 2026-12-15 00:55 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-16 02:01 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
 | Application | Catalog | Upstream chart | Upstream app | Status | Source |
 |---|---|---|---|---|---|
 | argo-cd | 10.20.6 | 10.20.12 | v3.6.6 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
-| argo-events | 2.4.28 | 2.4.29 | v1.9.13 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
+| argo-events | 2.4.28 | 2.4.30 | v1.9.13 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
 | argo-rollouts | 2.43.12 | 2.44.1 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
 | argo-workflows | 2.0.21 | 2.0.22 | v4.1.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
 | backstage | 2.12.0 | 2.13.0 | 1.55.2 | outdated :arrow_up: | `oci://ghcr.io/backstage/charts/backstage` |
-| capsule | 0.15.2 | 0.15.2 | 0.15.2 | up-to-date | `oci://ghcr.io/projectcapsule/charts/capsule` |
+| capsule | 0.15.2 | 0.16.0 | 0.16.0 | outdated :arrow_up: | `oci://ghcr.io/projectcapsule/charts/capsule` |
 | cert-manager-approver-policy | 0.29.0 | 0.29.0 | v0.29.0 | up-to-date | `oci://quay.io/jetstack/charts/cert-manager-approver-policy` |
 | crossplane | 2.5.0 | 2.5.0 | 2.5.0 | up-to-date | `https://charts.crossplane.io/stable (crossplane, mirrored)` |
 | dapr | 1.19.3 | 1.19.3 | 1.19.3 | up-to-date | `https://dapr.github.io/helm-charts (dapr, mirrored)` |
@@ -50,4 +50,4 @@ the daily workflow opens one pull request per outdated application.
 | vcluster | 0.38.0 | 0.38.0 | 0.38.0 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
 | victoria-logs | 0.13.14 | 0.13.15 | v1.56.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**12 application(s) outdated.**
+**13 application(s) outdated.**
