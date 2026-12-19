@@ -1,6 +1,6 @@
 # Upstream version report
 
-Generated 2026-12-18 12:12 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-19 11:39 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
@@ -11,7 +11,7 @@ the daily workflow opens one pull request per outdated application.
 | argo-rollouts | 2.43.12 | 2.44.1 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
 | argo-workflows | 2.0.21 | 2.0.22 | v4.1.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
 | backstage | 2.12.0 | 2.13.0 | 1.55.2 | outdated :arrow_up: | `oci://ghcr.io/backstage/charts/backstage` |
-| capsule | 0.15.2 | 0.16.0 | 0.16.0 | outdated :arrow_up: | `oci://ghcr.io/projectcapsule/charts/capsule` |
+| capsule | 0.15.2 | 0.16.1 | 0.16.1 | outdated :arrow_up: | `oci://ghcr.io/projectcapsule/charts/capsule` |
 | cert-manager-approver-policy | 0.29.0 | 0.29.0 | v0.29.0 | up-to-date | `oci://quay.io/jetstack/charts/cert-manager-approver-policy` |
 | crossplane | 2.5.0 | 2.5.0 | 2.5.0 | up-to-date | `https://charts.crossplane.io/stable (crossplane, mirrored)` |
 | dapr | 1.19.3 | 1.19.3 | 1.19.3 | up-to-date | `https://dapr.github.io/helm-charts (dapr, mirrored)` |
