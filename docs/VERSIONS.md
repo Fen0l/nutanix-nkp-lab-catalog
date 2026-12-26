@@ -1,6 +1,6 @@
 # Upstream version report
 
-Generated 2026-12-25 13:17 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-26 12:38 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
@@ -48,6 +48,6 @@ the daily workflow opens one pull request per outdated application.
 | trivy-operator | 0.32.1 | 0.32.1 | 0.30.1 | up-to-date | `oci://ghcr.io/aquasecurity/helm-charts/trivy-operator` |
 | trust-manager | 0.26.0 | 0.26.0 | v0.26.0 | up-to-date | `oci://quay.io/jetstack/charts/trust-manager` |
 | vcluster | 0.38.1 | 0.38.1 | 0.38.1 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
-| victoria-logs | 0.13.15 | 0.13.15 | v1.56.0 | up-to-date | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
+| victoria-logs | 0.13.15 | 0.13.16 | v1.57.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**2 application(s) outdated.**
+**3 application(s) outdated.**
