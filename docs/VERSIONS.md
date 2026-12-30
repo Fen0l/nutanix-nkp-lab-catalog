@@ -1,14 +1,14 @@
 # Upstream version report
 
-Generated 2026-12-29 14:42 UTC by `scripts/check-versions.sh --markdown`.
+Generated 2026-12-30 13:50 UTC by `scripts/check-versions.sh --markdown`.
 A new chart version becomes a new `applications/<app>/<version>/` directory (`scripts/bump-app.sh`);
 the daily workflow opens one pull request per outdated application.
 
 | Application | Catalog | Upstream chart | Upstream app | Status | Source |
 |---|---|---|---|---|---|
-| argo-cd | 10.20.13 | 10.20.14 | v3.6.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
+| argo-cd | 10.20.13 | 10.21.1 | v3.6.7 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-cd` |
 | argo-events | 2.5.0 | 2.5.0 | v1.9.13 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-events` |
-| argo-rollouts | 2.44.2 | 2.44.2 | v1.11.0 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
+| argo-rollouts | 2.44.2 | 2.44.3 | v1.11.0 | outdated :arrow_up: | `oci://ghcr.io/argoproj/argo-helm/argo-rollouts` |
 | argo-workflows | 2.0.23 | 2.0.23 | v4.1.8 | up-to-date | `oci://ghcr.io/argoproj/argo-helm/argo-workflows` |
 | backstage | 2.13.0 | 2.13.0 | 1.55.2 | up-to-date | `oci://ghcr.io/backstage/charts/backstage` |
 | capsule | 0.16.1 | 0.16.1 | 0.16.1 | up-to-date | `oci://ghcr.io/projectcapsule/charts/capsule` |
@@ -21,13 +21,13 @@ the daily workflow opens one pull request per outdated application.
 | flagger | 1.45.0 | 1.45.0 | 1.45.0 | up-to-date | `oci://ghcr.io/fluxcd/charts/flagger` |
 | gitea | 12.7.0 | 12.7.0 | 1.27.0 | up-to-date | `oci://docker.gitea.com/charts/gitea` |
 | ingress-nginx | 4.15.1 | 4.15.1 | 1.15.1 | up-to-date | `https://kubernetes.github.io/ingress-nginx (ingress-nginx, mirrored)` |
-| jenkins | 5.15.23 | 5.17.1 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
+| jenkins | 5.15.23 | 5.18.1 | 2.580.3 | outdated :arrow_up: | `oci://ghcr.io/jenkinsci/helm-charts/jenkins` |
 | k6-operator | 4.8.0 | 4.8.0 | 1.8.0 | up-to-date | `oci://ghcr.io/grafana/helm-charts/k6-operator` |
 | kafka-ui | 1.6.6 | 1.6.6 | v1.5.1 | up-to-date | `https://ui.charts.kafbat.io (kafka-ui, mirrored)` |
 | keda-add-ons-http | 0.16.0 | 0.16.0 | 0.16.0 | up-to-date | `https://kedacore.github.io/charts (keda-add-ons-http, mirrored)` |
 | keda | 2.21.2 | 2.21.2 | 2.21.2 | up-to-date | `https://kedacore.github.io/charts (keda, mirrored)` |
 | keycloak | 7.4.1 | 7.4.1 | 26.8.3 | up-to-date | `https://codecentric.github.io/helm-charts (keycloakx, mirrored)` |
-| kubescape-operator | 1.43.0 | 1.43.0 | 1.43.0 | up-to-date | `https://kubescape.github.io/helm-charts (kubescape-operator, mirrored)` |
+| kubescape-operator | 1.43.0 | 1.44.0 | 1.44.0 | outdated :arrow_up: | `https://kubescape.github.io/helm-charts (kubescape-operator, mirrored)` |
 | kured | 6.1.0 | 6.1.0 | 1.23.0 | up-to-date | `oci://ghcr.io/kubereboot/charts/kured` |
 | kyverno-policies | 3.10.0 | 3.10.0 | v1.20.0 | up-to-date | `oci://ghcr.io/kyverno/charts/kyverno-policies` |
 | kyverno | 3.10.0 | 3.10.0 | v1.20.0 | up-to-date | `oci://ghcr.io/kyverno/charts/kyverno` |
@@ -50,4 +50,4 @@ the daily workflow opens one pull request per outdated application.
 | vcluster | 0.38.1 | 0.38.1 | 0.38.1 | up-to-date | `https://charts.loft.sh (vcluster, mirrored)` |
 | victoria-logs | 0.13.15 | 0.13.16 | v1.57.0 | outdated :arrow_up: | `oci://ghcr.io/victoriametrics/helm-charts/victoria-logs-single` |
 
-**3 application(s) outdated.**
+**5 application(s) outdated.**
